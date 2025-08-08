@@ -1,3 +1,24 @@
+Nextjs Prompt-
+Create a Nextjs app landing page and only one h-screen component in the hero with an amazing headline
+
+the headline will be in left side middle part with white text
+
+this is the 
+
+use it video.webm available in the root for background
+
+and build proper navigation bars as a good sign of landing page
+
+and this landing page is about the best premium watch in the world with most expensive cost and competes with rolex watches and even beats in popularity. 
+
+So build it
+
+Keep white text in navigation, and use proper contrast and for reference I am attaching some frames from video so you have context
+
+video is 4 second long, load it, play it and pause when in last frame, donot loop it
+
+Use terminal commands and install the latest nextjs with shadcn
+
 Image Prompt-
 
 PROMPT: Continuation of the same luxury watch scene; keep left third dark gradient for text; right side the same bi‑metal gold/silver watch, camera angle rotated ~10° to showcase crown and bracelet; gentle specular light sweep across bezel/indices; emphasize crisp silver glints and warm gold accents; background unchanged (black marble/bokeh); ultra‑real product advertising look; no text, no logo.
