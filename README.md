@@ -1,3 +1,7 @@
+### Deploy
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/proSamik/video-landing-page-with-prompt)
+
 Nextjs Prompt-
 Create a Nextjs app landing page and only one h-screen component in the hero with an amazing headline
 
