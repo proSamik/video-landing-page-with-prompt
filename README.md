@@ -1,0 +1,23 @@
+Image Prompt-
+
+PROMPT: Continuation of the same luxury watch scene; keep left third dark gradient for text; right side the same bi‑metal gold/silver watch, camera angle rotated ~10° to showcase crown and bracelet; gentle specular light sweep across bezel/indices; emphasize crisp silver glints and warm gold accents; background unchanged (black marble/bokeh); ultra‑real product advertising look; no text, no logo.
+NEGATIVE: people, hands, brand logos, text, watermark, double crowns, warped links, overexposed, low‑res, noise.
+PARAMS: 16:9, Steps 30–40, CFG 6–8, Sampler DPM++ 2M Karras, Seed 12345
+
+
+Video Prompt-
+Create a 7‑second seamless-loop hero background video for a website. Aspect ratio 16:9. Composition: left 35% is a soft matte charcoal→black gradient reserved for text, right side features a photorealistic bi‑metal gold and silver Swiss luxury watch (Rolex/Armani‑inspired with no logos). Watch details: fluted bezel, sapphire crystal reflections, glossy black dial set to 10:10, applied indices, polished steel/gold bracelet, crown visible on the right. Background: dark black marble/bokeh, vignetted, out of focus. Lighting: cinematic—warm rim light from the right, cool fill from the left; deep contrast; controlled speculars on bezel/indices. Lens: 85mm macro look, shallow depth of field, extremely sharp metals, no fingerprints. 
+
+ Camera motion: subtle 2% push‑in over duration, gentle 10° clockwise yaw, micro parallax only (no large moves). A short, elegant light sweep glides across the bezel and indices around the mid‑point. 
+
+ Keyframes: 
+ - 0.0s (FIRST FRAME): watch at 3/4 angle facing slightly left; right edge at ~80% of frame width; left 35% clean and dark for text; highlights calm; no text or logos. 
+ - 3.5s: specular light sweep travels from upper‑right to lower‑right along bezel/indices; crown and first bracelet links catch glints. 
+ - 6.5s: camera completes ~10° yaw; push‑in finishes; highlights settle. 
+ - 7.0s (LAST FRAME): composition returns to closely match first frame (within ~1° angle and ~1% position) to enable a seamless loop; left gradient unchanged. 
+
+ Look/feel: ultra‑real premium product advertising, editorial quality, rich blacks without crushing detail, clean studio environment. 
+
+ Restrictions / negatives: no brand marks, no text, no watermark, no people or hands, no distortion (no extra crowns, warped links), avoid overexposure, avoid heavy motion blur, keep noise low. 
+
+ Output: 1920×1080 or 3840×2160, 24 fps, 7.0 s, muted. Optional seed: 12345 for continuity.
