@@ -4,8 +4,14 @@ PROMPT: Continuation of the same luxury watch scene; keep left third dark gradie
 NEGATIVE: people, hands, brand logos, text, watermark, double crowns, warped links, overexposed, low‑res, noise.
 PARAMS: 16:9, Steps 30–40, CFG 6–8, Sampler DPM++ 2M Karras, Seed 12345
 
+Output-
+
+<img width="1536" height="1024" alt="second" src="https://github.com/user-attachments/assets/7f1e0bdf-6b06-4632-8ec9-4ab711e18ba7" />
+
+
 
 Video Prompt-
+
 Create a 7‑second seamless-loop hero background video for a website. Aspect ratio 16:9. Composition: left 35% is a soft matte charcoal→black gradient reserved for text, right side features a photorealistic bi‑metal gold and silver Swiss luxury watch (Rolex/Armani‑inspired with no logos). Watch details: fluted bezel, sapphire crystal reflections, glossy black dial set to 10:10, applied indices, polished steel/gold bracelet, crown visible on the right. Background: dark black marble/bokeh, vignetted, out of focus. Lighting: cinematic—warm rim light from the right, cool fill from the left; deep contrast; controlled speculars on bezel/indices. Lens: 85mm macro look, shallow depth of field, extremely sharp metals, no fingerprints. 
 
  Camera motion: subtle 2% push‑in over duration, gentle 10° clockwise yaw, micro parallax only (no large moves). A short, elegant light sweep glides across the bezel and indices around the mid‑point. 
@@ -21,3 +27,14 @@ Create a 7‑second seamless-loop hero background video for a website. Aspect ra
  Restrictions / negatives: no brand marks, no text, no watermark, no people or hands, no distortion (no extra crowns, warped links), avoid overexposure, avoid heavy motion blur, keep noise low. 
 
  Output: 1920×1080 or 3840×2160, 24 fps, 7.0 s, muted. Optional seed: 12345 for continuity.
+
+Output-
+
+https://github.com/user-attachments/assets/9aa09cc2-667d-4a87-a749-7fcf6e65d2f3
+
+
+Reversed using DaVinci Resolve-
+
+https://github.com/user-attachments/assets/d84d421c-e177-47ec-b87f-cdbe519a2897
+
+
